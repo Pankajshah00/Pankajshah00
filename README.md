@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F2027,50:203A43,100:2C5364&text=Arpita%20Pathak&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20|%20Full%20Stack%20Developer%20|%20AI%20Enthusiast&descSize=20&descAlignY=55&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F2027,50:203A43,100:2C5364&text=Pankaj%20Shah&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20|%20Full%20Stack%20Developer%20|%20AI%20Enthusiast&descSize=20&descAlignY=55&animation=fadeIn"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Production+Ready+Applications+🚀;Backend+%7C+Frontend+%7C+AI;Always+Learning+New+Technologies+⚡)](https://git.io/typing-svg)
 
@@ -54,7 +54,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Arpita34&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Pankajshah00&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Arpita34&theme=tokyonight&hide_border=true"/>
 
@@ -64,7 +64,7 @@
 
 <div align="center">
 
-<img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arpita34&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pankajshah00&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
