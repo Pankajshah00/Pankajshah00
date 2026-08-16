@@ -54,7 +54,9 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Pankajshah00&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=Pankajshah00&theme=blueberry&hide_border=true&border_radius=5" alt="GitHub Streak" /></a>
+
+
 
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Arpita34&theme=tokyonight&hide_border=true"/>
 
