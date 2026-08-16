@@ -14,7 +14,7 @@
 
 ### 💙 About Me
 
-- 🎓 B.Tech in Computer Science & Engineering @ **IIITDM Jabalpur**
+- 🎓 B.Tech in Computer Science & Engineering @ **BUIT BHOPAL**
 - 💻 Passionate about **Software Engineering**
 - 🚀 Interested in **Backend Development, Full Stack & AI**
 - 🌱 Currently exploring **Cloud, System Design & Scalable Systems**
